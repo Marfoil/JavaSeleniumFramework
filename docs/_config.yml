@@ -1,0 +1,20 @@
+title: JavaSeleniumFramework
+description: Documentation for the Java Selenium BDD Automation Framework
+theme: just-the-docs
+baseurl: "/JavaSeleniumFramework"
+
+search_enabled: true
+search.button: true
+
+aux_links:
+  "GitHub":
+    - "https://github.com/Marfoil/JavaSeleniumFramework"
+
+nav_sort: order
+
+back_to_top: true
+back_to_top_text: "Back to top"
+
+footer_content: "JavaSeleniumFramework - Licensed under Apache 2.0"
+
+color_scheme: dark

@@ -1,0 +1,28 @@
+{
+  "localExecution": true,
+  "configurations": [
+    {
+      "tag": "Web",
+      "baseUrl": "https://www.saucedemo.com/",
+      "selenoidUri": "http://localhost:4444/wd/hub",
+      "webDriverType": "local",
+      "browser": "Chrome",
+      "browserVersion": "",
+      "resolution": "1920x1080",
+      "deleteEvidencesForPassedTests": true,
+      "downloadDataPath": "target/downloads",
+      "outputDataPath": "target/outputData",
+      "capabilities": []
+    },
+    {
+      "tag": "API",
+      "capabilities": [
+        {
+          "apiType": "USERS",
+          "baseUrl": "https://reqres.in/api/"
+        }
+      ]
+    }
+  ],
+  "evidencesFolder": "target/evidences"
+}
